@@ -2,6 +2,7 @@ node_modules/
 dist/
 .deploy/
 coverage/
+.idea/
 
 .env
 .env.local
