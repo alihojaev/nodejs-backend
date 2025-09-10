@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.deploy/
+coverage/
+
+.env
+.env.local
+apps/*/.env
+apps/*/.env.local
+
+npm-debug.log*
+yarn-error.log*
+
+.DS_Store
